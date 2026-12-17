@@ -1,0 +1,19 @@
+# Input catalog: download it yourself (see README). It is ~53 MB.
+hip_main.dat
+hip_main.dat.gz
+
+# Parsed-catalog cache written by the script
+cache/
+
+# Generated tiles: ~250,000 PNGs and >1 GB when every level is rendered
+star_tiles_radec/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
