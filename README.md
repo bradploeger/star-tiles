@@ -103,7 +103,7 @@ Star data is from the Hipparcos main catalog: ESA, 1997, *The Hipparcos and Tych
 
 ## Manifesto
 
-This project is part of a larger set of free, privacy-respecting tools. Read why I build them in [MANIFESTO.md](MANIFESTO.md).
+This project is part of a larger set of free, privacy-respecting tools. Read why I build them at [bradploeger.com/manifesto](https://bradploeger.com/manifesto/).
 
 ## License
 
